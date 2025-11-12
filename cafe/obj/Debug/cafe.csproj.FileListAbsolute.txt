@@ -1,0 +1,17 @@
+E:\dharmik\c#\cafe\bin\Debug\cafe.exe.config
+E:\dharmik\c#\cafe\bin\Debug\cafe.exe
+E:\dharmik\c#\cafe\bin\Debug\cafe.pdb
+E:\dharmik\c#\cafe\obj\Debug\cafe.Form1.resources
+E:\dharmik\c#\cafe\obj\Debug\cafe.Properties.Resources.resources
+E:\dharmik\c#\cafe\obj\Debug\cafe.csproj.GenerateResource.cache
+E:\dharmik\c#\cafe\obj\Debug\cafe.csproj.CoreCompileInputs.cache
+E:\dharmik\c#\cafe\obj\Debug\cafe.exe
+E:\dharmik\c#\cafe\obj\Debug\cafe.pdb
+E:\dharmik\c#\cafe\bin\Debug\bin\Debug\cafe.mdf
+E:\dharmik\c#\cafe\bin\Debug\bin\Debug\cafe_log.ldf
+E:\dharmik\c#\cafe\obj\Debug\cafe.login.resources
+E:\dharmik\c#\cafe\obj\Debug\cafe.home.resources
+E:\dharmik\c#\cafe\obj\Debug\cafe.items.resources
+E:\dharmik\c#\cafe\obj\Debug\cafe.customer.resources
+E:\dharmik\c#\cafe\obj\Debug\cafe.order.resources
+E:\dharmik\c#\cafe\obj\Debug\cafe.csproj.AssemblyReference.cache
